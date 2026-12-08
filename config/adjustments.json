@@ -1,0 +1,25 @@
+{
+  "note": "Expert-judgment rating nudges from the SUMMER 2026 transfer window. These are added to the model's history-based ratings. Scale is log-goals, same as the model: attack +0.10 ~= scoring ~10% more; defence +0.10 ~= conceding ~10% fewer (defence is 'higher = better'). Sized from each club's key ins/outs and transfer-window grades (Premier League official + Bleacher Report, Aug 2026). Edit freely and re-run src/predict.py.",
+  "teams": {
+    "Arsenal":       {"attack":  0.02, "defence":  0.05, "grade": "C",  "in": "Bruno Guimaraes, Hincapie, Tzolis", "out": "Trossard, Kiwior", "why": "Elite CM + CB strengthen the spine of the reigning champions; only lost squad attackers."},
+    "Chelsea":       {"attack":  0.08, "defence":  0.02, "grade": "B+", "in": "Morgan Rogers (record), Emegha, Lacroix, Quenda", "out": "Cucurella, Santos, Chalobah", "why": "Record-breaking attacking upgrade; still evolving defence."},
+    "Tottenham":     {"attack":  0.03, "defence":  0.07, "grade": "B+", "in": "Sandro Tonali, Fernandes, Robertson, Senesi, van Hecke", "out": "Vuskovic", "why": "Two record deals; midfield + defensive depth, still light up front."},
+    "Man United":    {"attack":  0.02, "defence":  0.03, "grade": "B-", "in": "Andrey Santos, Tielemans", "out": "Casemiro, Sancho, Hojlund", "why": "Cut deadwood, added proven PL midfielders; modest net gain."},
+    "Brentford":     {"attack":  0.02, "defence":  0.02, "grade": "B",  "in": "Sangare (record), C. Wilson, Anthony, Schuster", "out": "—", "why": "Sensible depth-building, no key losses."},
+    "Brighton":      {"attack":  0.02, "defence":  0.02, "grade": "B+", "in": "Vuskovic, Struijk, Yohanna", "out": "van Hecke, Welbeck, March", "why": "Busy but balanced rebuild."},
+    "Leeds":         {"attack":  0.01, "defence":  0.03, "grade": "B-", "in": "Trafford (GK), C. Wilson, Muharemovic", "out": "Struijk", "why": "Upgraded goalkeeper and depth for a survival push."},
+    "Everton":       {"attack":  0.01, "defence":  0.02, "grade": "C+", "in": "Hackney, Norgaard, George, Rohl", "out": "Gueye, Coleman", "why": "Solid midfield refresh, modest overall."},
+    "Fulham":        {"attack":  0.01, "defence":  0.00, "grade": "C+", "in": "G. Garcia, Palacios (Real Madrid)", "out": "Jimenez, H. Wilson", "why": "Promising young talent, lost their No.9."},
+    "Ipswich":       {"attack":  0.03, "defence":  0.02, "grade": "C+", "in": "Maeda, Diop, Fatawu, Emersonn, Lukic", "out": "—", "why": "Strong window for a promoted side; lifts them above the promoted baseline."},
+    "Sunderland":    {"attack": -0.02, "defence": -0.02, "grade": "F",  "in": "Meunier", "out": "Mayenda", "why": "Almost no reinforcement despite Europa commitments."},
+    "Hull":          {"attack":  0.00, "defence":  0.00, "grade": "D",  "in": "Butland, Targett, Morita", "out": "Pandur", "why": "Promoted; still mid-rebuild — sits at the promoted baseline."},
+    "Coventry":      {"attack": -0.02, "defence": -0.02, "grade": "D-", "in": "Amenda, Tchaouna", "out": "—", "why": "Promoted and look underprepared for the step up."},
+    "Crystal Palace":{"attack": -0.01, "defence": -0.05, "grade": "D-", "in": "Mingueza", "out": "Lacroix", "why": "Lost a key centre-back, thin cover with European football added."},
+    "Bournemouth":   {"attack": -0.02, "defence": -0.05, "grade": "D+", "in": "A. Silva, Rodriguez", "out": "Senesi, Jimenez", "why": "Defensively depleted after key departures."},
+    "Aston Villa":   {"attack": -0.06, "defence":  0.00, "grade": "B-", "in": "Garnacho (loan), Joao Gomes, Manzambi", "out": "Morgan Rogers, Tielemans, Digne", "why": "Sold their creative talisman Rogers to a rival; replacements unproven."},
+    "Nott'm Forest": {"attack": -0.05, "defence": -0.03, "grade": "F",  "in": "Schlager", "out": "Elliot Anderson (record sale)", "why": "Lost their midfield engine for a British record; barely reinvested."},
+    "Newcastle":     {"attack": -0.09, "defence": -0.06, "grade": "F",  "in": "Bamba, Toure, Steur (prospects)", "out": "Bruno Guimaraes, Tonali, Gordon", "why": "Sold their spine and top scorer; replaced with youth."},
+    "Man City":      {"attack": -0.04, "defence": -0.08, "grade": "D",  "in": "Elliot Anderson (record), Monga", "out": "Bernardo Silva, Stones, Akanji, Ake", "why": "Big defensive exodus only partly offset; regression risk."},
+    "Liverpool":     {"attack": -0.13, "defence": -0.06, "grade": "D-", "in": "Jacquet, Munoz", "out": "Salah, Konate, Robertson", "why": "Losing a 25+ goal talisman plus first-choice CB/LB with minimal replacement."}
+  }
+}

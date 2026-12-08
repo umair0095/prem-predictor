@@ -1,0 +1,4 @@
+# Core scientific Python stack — that's all this project needs.
+numpy>=1.24      # fast array math: the model's parameters and the season simulation live in numpy arrays
+pandas>=2.0      # tabular data: loading, cleaning and joining the season CSVs
+scipy>=1.10      # optimisation (fitting the model) and the Poisson probability distribution

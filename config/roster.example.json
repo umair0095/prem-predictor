@@ -1,0 +1,10 @@
+{
+  "season": "2026/27",
+  "note": "Custom 2026/27 roster. Copy this file to config/roster.json and edit the 20 teams to match the real promoted/relegated sides, then re-run src/predict.py.",
+  "teams": [
+    "Arsenal", "Aston Villa", "Bournemouth", "Brentford", "Brighton",
+    "Burnley", "Chelsea", "Crystal Palace", "Everton", "Fulham",
+    "Leeds", "Liverpool", "Man City", "Man United", "Newcastle",
+    "Nott'm Forest", "Sunderland", "Tottenham", "West Ham", "Wolves"
+  ]
+}

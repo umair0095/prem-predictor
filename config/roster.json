@@ -1,0 +1,11 @@
+{
+  "season": "2026/27",
+  "note": "Real 2026/27 line-up. Relegated 2025/26: Wolves, Burnley, West Ham. Promoted from Championship: Coventry, Ipswich, Hull. Sources: premierleague.com, Wikipedia.",
+  "teams": [
+    "Arsenal", "Aston Villa", "Bournemouth", "Brentford", "Brighton",
+    "Chelsea", "Coventry", "Crystal Palace", "Everton", "Fulham",
+    "Hull", "Ipswich", "Leeds", "Liverpool", "Man City",
+    "Man United", "Newcastle", "Nott'm Forest", "Sunderland", "Tottenham"
+  ],
+  "promoted": ["Coventry", "Hull", "Ipswich"]
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premier League Predictor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="badge">⚽ Premier League Predictor</div>
+      <h1 id="season-title">Loading…</h1>
+      <p class="sub" id="meta-line"></p>
+      <div class="champion-card" id="champion-card"></div>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="title">Title Race</button>
+    <button class="tab" data-tab="table">Predicted Table</button>
+    <button class="tab" data-tab="transfers">Transfers</button>
+    <button class="tab" data-tab="fixtures">Match Forecasts</button>
+    <button class="tab" data-tab="how">How It Works</button>
+  </nav>
+
+  <main>
+    <!-- TITLE RACE -->
+    <section id="tab-title" class="tab-panel active">
+      <h2>Who wins the league?</h2>
+      <p class="lead">Each bar is the share of 10,000 simulated seasons that team finished 1st.</p>
+      <div id="title-bars" class="bars"></div>
+
+      <h3>Full probabilities</h3>
+      <div class="table-wrap">
+        <table id="title-table">
+          <thead>
+            <tr><th>#</th><th class="l">Team</th><th>Title %</th><th>Top 4 %</th><th>Relegation %</th><th>Exp. pts</th><th>ELO</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PREDICTED TABLE -->
+    <section id="tab-table" class="tab-panel">
+      <h2>Predicted final table</h2>
+      <p class="lead">Ranked by average points across all simulations. Attack &amp; defence are the model's fitted ratings (higher = better).</p>
+      <div class="table-wrap">
+        <table id="predicted-table">
+          <thead>
+            <tr><th>Pos</th><th class="l">Team</th><th>Exp. pts</th><th>Attack</th><th>Defence</th><th>ELO</th><th>Title %</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TRANSFERS -->
+    <section id="tab-transfers" class="tab-panel">
+      <h2>Summer 2026 transfer impact</h2>
+      <p class="lead">The match data can't know about this summer's business, so we nudge each team's ratings by hand from their signings and departures. Green = the model now rates them higher than history alone; red = lower.</p>
+      <div id="transfers-list" class="transfers"></div>
+    </section>
+
+    <!-- FIXTURES -->
+    <section id="tab-fixtures" class="tab-panel">
+      <h2>Match forecasts</h2>
+      <p class="lead">Win / draw / loss probability and the single most likely scoreline for every fixture.</p>
+      <div class="week-nav">
+        <button id="prev-week">‹</button>
+        <span id="week-label">Match Week 1</span>
+        <button id="next-week">›</button>
+      </div>
+      <div id="fixtures-list" class="fixtures"></div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="tab-how" class="tab-panel">
+      <h2>How it works</h2>
+      <div class="how-grid" id="how-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with Python (numpy · pandas · scipy) and a Dixon-Coles Poisson model.
+       Data: football-data.co.uk. Forecasts are probabilistic, not certainties.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

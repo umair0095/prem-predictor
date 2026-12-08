@@ -1,0 +1,776 @@
+{
+  "meta": {
+    "season": "2026/27",
+    "generated": "2026-08-11 20:36",
+    "n_sims": 10000,
+    "seasons_trained": 11,
+    "matches_trained": 4180,
+    "home_advantage": 1.19,
+    "roster_note": "Real 2026/27 line-up. Relegated 2025/26: Wolves, Burnley, West Ham. Promoted from Championship: Coventry, Ipswich, Hull. Sources: premierleague.com, Wikipedia.",
+    "predicted_champion": "Arsenal"
+  },
+  "title_race": [
+    {
+      "team": "Arsenal",
+      "champion_pct": 66.6,
+      "top4_pct": 98.8,
+      "relegation_pct": 0.0,
+      "exp_points": 82.1,
+      "exp_rank": 1.5,
+      "attack": 0.512,
+      "defence": 0.541,
+      "elo": 1734,
+      "transfer": {
+        "attack": 0.02,
+        "defence": 0.05,
+        "grade": "C",
+        "in": "Bruno Guimaraes, Hincapie, Tzolis",
+        "out": "Trossard, Kiwior",
+        "why": "Elite CM + CB strengthen the spine of the reigning champions; only lost squad attackers."
+      }
+    },
+    {
+      "team": "Man City",
+      "champion_pct": 28.1,
+      "top4_pct": 93.8,
+      "relegation_pct": 0.0,
+      "exp_points": 76.7,
+      "exp_rank": 2.2,
+      "attack": 0.551,
+      "defence": 0.261,
+      "elo": 1711,
+      "transfer": {
+        "attack": -0.04,
+        "defence": -0.08,
+        "grade": "D",
+        "in": "Elliot Anderson (record), Monga",
+        "out": "Bernardo Silva, Stones, Akanji, Ake",
+        "why": "Big defensive exodus only partly offset; regression risk."
+      }
+    },
+    {
+      "team": "Chelsea",
+      "champion_pct": 1.8,
+      "top4_pct": 43.4,
+      "relegation_pct": 0.0,
+      "exp_points": 63.8,
+      "exp_rank": 5.8,
+      "attack": 0.396,
+      "defence": 0.039,
+      "elo": 1559,
+      "transfer": {
+        "attack": 0.08,
+        "defence": 0.02,
+        "grade": "B+",
+        "in": "Morgan Rogers (record), Emegha, Lacroix, Quenda",
+        "out": "Cucurella, Santos, Chalobah",
+        "why": "Record-breaking attacking upgrade; still evolving defence."
+      }
+    },
+    {
+      "team": "Liverpool",
+      "champion_pct": 1.3,
+      "top4_pct": 37.5,
+      "relegation_pct": 0.0,
+      "exp_points": 62.6,
+      "exp_rank": 6.4,
+      "attack": 0.388,
+      "defence": 0.01,
+      "elo": 1625,
+      "transfer": {
+        "attack": -0.13,
+        "defence": -0.06,
+        "grade": "D-",
+        "in": "Jacquet, Munoz",
+        "out": "Salah, Konate, Robertson",
+        "why": "Losing a 25+ goal talisman plus first-choice CB/LB with minimal replacement."
+      }
+    },
+    {
+      "team": "Man United",
+      "champion_pct": 0.9,
+      "top4_pct": 33.3,
+      "relegation_pct": 0.0,
+      "exp_points": 61.9,
+      "exp_rank": 6.6,
+      "attack": 0.344,
+      "defence": 0.044,
+      "elo": 1632,
+      "transfer": {
+        "attack": 0.02,
+        "defence": 0.03,
+        "grade": "B-",
+        "in": "Andrey Santos, Tielemans",
+        "out": "Casemiro, Sancho, Hojlund",
+        "why": "Cut deadwood, added proven PL midfielders; modest net gain."
+      }
+    },
+    {
+      "team": "Brentford",
+      "champion_pct": 0.4,
+      "top4_pct": 17.7,
+      "relegation_pct": 0.0,
+      "exp_points": 58.2,
+      "exp_rank": 8.4,
+      "attack": 0.306,
+      "defence": -0.027,
+      "elo": 1557,
+      "transfer": {
+        "attack": 0.02,
+        "defence": 0.02,
+        "grade": "B",
+        "in": "Sangare (record), C. Wilson, Anthony, Schuster",
+        "out": "\u2014",
+        "why": "Sensible depth-building, no key losses."
+      }
+    },
+    {
+      "team": "Brighton",
+      "champion_pct": 0.3,
+      "top4_pct": 18.3,
+      "relegation_pct": 0.0,
+      "exp_points": 58.1,
+      "exp_rank": 8.4,
+      "attack": 0.267,
+      "defence": 0.019,
+      "elo": 1564,
+      "transfer": {
+        "attack": 0.02,
+        "defence": 0.02,
+        "grade": "B+",
+        "in": "Vuskovic, Struijk, Yohanna",
+        "out": "van Hecke, Welbeck, March",
+        "why": "Busy but balanced rebuild."
+      }
+    },
+    {
+      "team": "Aston Villa",
+      "champion_pct": 0.1,
+      "top4_pct": 13.6,
+      "relegation_pct": 0.1,
+      "exp_points": 56.7,
+      "exp_rank": 9.1,
+      "attack": 0.236,
+      "defence": 0.01,
+      "elo": 1615,
+      "transfer": {
+        "attack": -0.06,
+        "defence": 0.0,
+        "grade": "B-",
+        "in": "Garnacho (loan), Joao Gomes, Manzambi",
+        "out": "Morgan Rogers, Tielemans, Digne",
+        "why": "Sold their creative talisman Rogers to a rival; replacements unproven."
+      }
+    },
+    {
+      "team": "Tottenham",
+      "champion_pct": 0.1,
+      "top4_pct": 11.7,
+      "relegation_pct": 0.1,
+      "exp_points": 55.8,
+      "exp_rank": 9.6,
+      "attack": 0.287,
+      "defence": -0.08,
+      "elo": 1474,
+      "transfer": {
+        "attack": 0.03,
+        "defence": 0.07,
+        "grade": "B+",
+        "in": "Sandro Tonali, Fernandes, Robertson, Senesi, van Hecke",
+        "out": "Vuskovic",
+        "why": "Two record deals; midfield + defensive depth, still light up front."
+      }
+    },
+    {
+      "team": "Newcastle",
+      "champion_pct": 0.1,
+      "top4_pct": 7.7,
+      "relegation_pct": 0.2,
+      "exp_points": 54.0,
+      "exp_rank": 10.5,
+      "attack": 0.259,
+      "defence": -0.095,
+      "elo": 1546,
+      "transfer": {
+        "attack": -0.09,
+        "defence": -0.06,
+        "grade": "F",
+        "in": "Bamba, Toure, Steur (prospects)",
+        "out": "Bruno Guimaraes, Tonali, Gordon",
+        "why": "Sold their spine and top scorer; replaced with youth."
+      }
+    },
+    {
+      "team": "Bournemouth",
+      "champion_pct": 0.1,
+      "top4_pct": 5.9,
+      "relegation_pct": 0.2,
+      "exp_points": 53.2,
+      "exp_rank": 10.9,
+      "attack": 0.231,
+      "defence": -0.085,
+      "elo": 1600,
+      "transfer": {
+        "attack": -0.02,
+        "defence": -0.05,
+        "grade": "D+",
+        "in": "A. Silva, Rodriguez",
+        "out": "Senesi, Jimenez",
+        "why": "Defensively depleted after key departures."
+      }
+    },
+    {
+      "team": "Everton",
+      "champion_pct": 0.0,
+      "top4_pct": 3.6,
+      "relegation_pct": 0.5,
+      "exp_points": 51.2,
+      "exp_rank": 11.8,
+      "attack": 0.024,
+      "defence": 0.075,
+      "elo": 1527,
+      "transfer": {
+        "attack": 0.01,
+        "defence": 0.02,
+        "grade": "C+",
+        "in": "Hackney, Norgaard, George, Rohl",
+        "out": "Gueye, Coleman",
+        "why": "Solid midfield refresh, modest overall."
+      }
+    },
+    {
+      "team": "Fulham",
+      "champion_pct": 0.0,
+      "top4_pct": 4.5,
+      "relegation_pct": 0.3,
+      "exp_points": 52.1,
+      "exp_rank": 11.4,
+      "attack": 0.134,
+      "defence": -0.011,
+      "elo": 1538,
+      "transfer": {
+        "attack": 0.01,
+        "defence": 0.0,
+        "grade": "C+",
+        "in": "G. Garcia, Palacios (Real Madrid)",
+        "out": "Jimenez, H. Wilson",
+        "why": "Promising young talent, lost their No.9."
+      }
+    },
+    {
+      "team": "Leeds",
+      "champion_pct": 0.0,
+      "top4_pct": 3.4,
+      "relegation_pct": 0.6,
+      "exp_points": 50.6,
+      "exp_rank": 12.2,
+      "attack": 0.154,
+      "defence": -0.081,
+      "elo": 1515,
+      "transfer": {
+        "attack": 0.01,
+        "defence": 0.03,
+        "grade": "B-",
+        "in": "Trafford (GK), C. Wilson, Muharemovic",
+        "out": "Struijk",
+        "why": "Upgraded goalkeeper and depth for a survival push."
+      }
+    },
+    {
+      "team": "Crystal Palace",
+      "champion_pct": 0.0,
+      "top4_pct": 1.4,
+      "relegation_pct": 1.2,
+      "exp_points": 47.9,
+      "exp_rank": 13.4,
+      "attack": 0.057,
+      "defence": -0.064,
+      "elo": 1521,
+      "transfer": {
+        "attack": -0.01,
+        "defence": -0.05,
+        "grade": "D-",
+        "in": "Mingueza",
+        "out": "Lacroix",
+        "why": "Lost a key centre-back, thin cover with European football added."
+      }
+    },
+    {
+      "team": "Nott'm Forest",
+      "champion_pct": 0.0,
+      "top4_pct": 3.6,
+      "relegation_pct": 0.5,
+      "exp_points": 51.3,
+      "exp_rank": 11.8,
+      "attack": 0.12,
+      "defence": -0.031,
+      "elo": 1533,
+      "transfer": {
+        "attack": -0.05,
+        "defence": -0.03,
+        "grade": "F",
+        "in": "Schlager",
+        "out": "Elliot Anderson (record sale)",
+        "why": "Lost their midfield engine for a British record; barely reinvested."
+      }
+    },
+    {
+      "team": "Sunderland",
+      "champion_pct": 0.0,
+      "top4_pct": 1.9,
+      "relegation_pct": 1.1,
+      "exp_points": 48.9,
+      "exp_rank": 12.9,
+      "attack": -0.022,
+      "defence": 0.053,
+      "elo": 1526,
+      "transfer": {
+        "attack": -0.02,
+        "defence": -0.02,
+        "grade": "F",
+        "in": "Meunier",
+        "out": "Mayenda",
+        "why": "Almost no reinforcement despite Europa commitments."
+      }
+    },
+    {
+      "team": "Ipswich",
+      "champion_pct": 0.0,
+      "top4_pct": 0.0,
+      "relegation_pct": 97.5,
+      "exp_points": 23.7,
+      "exp_rank": 18.8,
+      "attack": -0.44,
+      "defence": -0.399,
+      "elo": 1406,
+      "transfer": {
+        "attack": 0.03,
+        "defence": 0.02,
+        "grade": "C+",
+        "in": "Maeda, Diop, Fatawu, Emersonn, Lukic",
+        "out": "\u2014",
+        "why": "Strong window for a promoted side; lifts them above the promoted baseline."
+      }
+    },
+    {
+      "team": "Coventry",
+      "champion_pct": 0.0,
+      "top4_pct": 0.0,
+      "relegation_pct": 99.0,
+      "exp_points": 21.7,
+      "exp_rank": 19.1,
+      "attack": -0.49,
+      "defence": -0.439,
+      "elo": 1500,
+      "transfer": {
+        "attack": -0.02,
+        "defence": -0.02,
+        "grade": "D-",
+        "in": "Amenda, Tchaouna",
+        "out": "\u2014",
+        "why": "Promoted and look underprepared for the step up."
+      }
+    },
+    {
+      "team": "Hull",
+      "champion_pct": 0.0,
+      "top4_pct": 0.0,
+      "relegation_pct": 98.4,
+      "exp_points": 22.8,
+      "exp_rank": 19.0,
+      "attack": -0.47,
+      "defence": -0.419,
+      "elo": 1472,
+      "transfer": {
+        "attack": 0.0,
+        "defence": 0.0,
+        "grade": "D",
+        "in": "Butland, Targett, Morita",
+        "out": "Pandur",
+        "why": "Promoted; still mid-rebuild \u2014 sits at the promoted baseline."
+      }
+    }
+  ],
+  "predicted_table": [
+    {
+      "team": "Arsenal",
+      "champion_pct": 66.6,
+      "top4_pct": 98.8,
+      "relegation_pct": 0.0,
+      "exp_points": 82.1,
+      "exp_rank": 1.5,
+      "attack": 0.512,
+      "defence": 0.541,
+      "elo": 1734,
+      "transfer": {
+        "attack": 0.02,
+        "defence": 0.05,
+        "grade": "C",
+        "in": "Bruno Guimaraes, Hincapie, Tzolis",
+        "out": "Trossard, Kiwior",
+        "why": "Elite CM + CB strengthen the spine of the reigning champions; only lost squad attackers."
+      }
+    },
+    {
+      "team": "Man City",
+      "champion_pct": 28.1,
+      "top4_pct": 93.8,
+      "relegation_pct": 0.0,
+      "exp_points": 76.7,
+      "exp_rank": 2.2,
+      "attack": 0.551,
+      "defence": 0.261,
+      "elo": 1711,
+      "transfer": {
+        "attack": -0.04,
+        "defence": -0.08,
+        "grade": "D",
+        "in": "Elliot Anderson (record), Monga",
+        "out": "Bernardo Silva, Stones, Akanji, Ake",
+        "why": "Big defensive exodus only partly offset; regression risk."
+      }
+    },
+    {
+      "team": "Chelsea",
+      "champion_pct": 1.8,
+      "top4_pct": 43.4,
+      "relegation_pct": 0.0,
+      "exp_points": 63.8,
+      "exp_rank": 5.8,
+      "attack": 0.396,
+      "defence": 0.039,
+      "elo": 1559,
+      "transfer": {
+        "attack": 0.08,
+        "defence": 0.02,
+        "grade": "B+",
+        "in": "Morgan Rogers (record), Emegha, Lacroix, Quenda",
+        "out": "Cucurella, Santos, Chalobah",
+        "why": "Record-breaking attacking upgrade; still evolving defence."
+      }
+    },
+    {
+      "team": "Liverpool",
+      "champion_pct": 1.3,
+      "top4_pct": 37.5,
+      "relegation_pct": 0.0,
+      "exp_points": 62.6,
+      "exp_rank": 6.4,
+      "attack": 0.388,
+      "defence": 0.01,
+      "elo": 1625,
+      "transfer": {
+        "attack": -0.13,
+        "defence": -0.06,
+        "grade": "D-",
+        "in": "Jacquet, Munoz",
+        "out": "Salah, Konate, Robertson",
+        "why": "Losing a 25+ goal talisman plus first-choice CB/LB with minimal replacement."
+      }
+    },
+    {
+      "team": "Man United",
+      "champion_pct": 0.9,
+      "top4_pct": 33.3,
+      "relegation_pct": 0.0,
+      "exp_points": 61.9,
+      "exp_rank": 6.6,
+      "attack": 0.344,
+      "defence": 0.044,
+      "elo": 1632,
+      "transfer": {
+        "attack": 0.02,
+        "defence": 0.03,
+        "grade": "B-",
+        "in": "Andrey Santos, Tielemans",
+        "out": "Casemiro, Sancho, Hojlund",
+        "why": "Cut deadwood, added proven PL midfielders; modest net gain."
+      }
+    },
+    {
+      "team": "Brentford",
+      "champion_pct": 0.4,
+      "top4_pct": 17.7,
+      "relegation_pct": 0.0,
+      "exp_points": 58.2,
+      "exp_rank": 8.4,
+      "attack": 0.306,
+      "defence": -0.027,
+      "elo": 1557,
+      "transfer": {
+        "attack": 0.02,
+        "defence": 0.02,
+        "grade": "B",
+        "in": "Sangare (record), C. Wilson, Anthony, Schuster",
+        "out": "\u2014",
+        "why": "Sensible depth-building, no key losses."
+      }
+    },
+    {
+      "team": "Brighton",
+      "champion_pct": 0.3,
+      "top4_pct": 18.3,
+      "relegation_pct": 0.0,
+      "exp_points": 58.1,
+      "exp_rank": 8.4,
+      "attack": 0.267,
+      "defence": 0.019,
+      "elo": 1564,
+      "transfer": {
+        "attack": 0.02,
+        "defence": 0.02,
+        "grade": "B+",
+        "in": "Vuskovic, Struijk, Yohanna",
+        "out": "van Hecke, Welbeck, March",
+        "why": "Busy but balanced rebuild."
+      }
+    },
+    {
+      "team": "Aston Villa",
+      "champion_pct": 0.1,
+      "top4_pct": 13.6,
+      "relegation_pct": 0.1,
+      "exp_points": 56.7,
+      "exp_rank": 9.1,
+      "attack": 0.236,
+      "defence": 0.01,
+      "elo": 1615,
+      "transfer": {
+        "attack": -0.06,
+        "defence": 0.0,
+        "grade": "B-",
+        "in": "Garnacho (loan), Joao Gomes, Manzambi",
+        "out": "Morgan Rogers, Tielemans, Digne",
+        "why": "Sold their creative talisman Rogers to a rival; replacements unproven."
+      }
+    },
+    {
+      "team": "Tottenham",
+      "champion_pct": 0.1,
+      "top4_pct": 11.7,
+      "relegation_pct": 0.1,
+      "exp_points": 55.8,
+      "exp_rank": 9.6,
+      "attack": 0.287,
+      "defence": -0.08,
+      "elo": 1474,
+      "transfer": {
+        "attack": 0.03,
+        "defence": 0.07,
+        "grade": "B+",
+        "in": "Sandro Tonali, Fernandes, Robertson, Senesi, van Hecke",
+        "out": "Vuskovic",
+        "why": "Two record deals; midfield + defensive depth, still light up front."
+      }
+    },
+    {
+      "team": "Newcastle",
+      "champion_pct": 0.1,
+      "top4_pct": 7.7,
+      "relegation_pct": 0.2,
+      "exp_points": 54.0,
+      "exp_rank": 10.5,
+      "attack": 0.259,
+      "defence": -0.095,
+      "elo": 1546,
+      "transfer": {
+        "attack": -0.09,
+        "defence": -0.06,
+        "grade": "F",
+        "in": "Bamba, Toure, Steur (prospects)",
+        "out": "Bruno Guimaraes, Tonali, Gordon",
+        "why": "Sold their spine and top scorer; replaced with youth."
+      }
+    },
+    {
+      "team": "Bournemouth",
+      "champion_pct": 0.1,
+      "top4_pct": 5.9,
+      "relegation_pct": 0.2,
+      "exp_points": 53.2,
+      "exp_rank": 10.9,
+      "attack": 0.231,
+      "defence": -0.085,
+      "elo": 1600,
+      "transfer": {
+        "attack": -0.02,
+        "defence": -0.05,
+        "grade": "D+",
+        "in": "A. Silva, Rodriguez",
+        "out": "Senesi, Jimenez",
+        "why": "Defensively depleted after key departures."
+      }
+    },
+    {
+      "team": "Fulham",
+      "champion_pct": 0.0,
+      "top4_pct": 4.5,
+      "relegation_pct": 0.3,
+      "exp_points": 52.1,
+      "exp_rank": 11.4,
+      "attack": 0.134,
+      "defence": -0.011,
+      "elo": 1538,
+      "transfer": {
+        "attack": 0.01,
+        "defence": 0.0,
+        "grade": "C+",
+        "in": "G. Garcia, Palacios (Real Madrid)",
+        "out": "Jimenez, H. Wilson",
+        "why": "Promising young talent, lost their No.9."
+      }
+    },
+    {
+      "team": "Nott'm Forest",
+      "champion_pct": 0.0,
+      "top4_pct": 3.6,
+      "relegation_pct": 0.5,
+      "exp_points": 51.3,
+      "exp_rank": 11.8,
+      "attack": 0.12,
+      "defence": -0.031,
+      "elo": 1533,
+      "transfer": {
+        "attack": -0.05,
+        "defence": -0.03,
+        "grade": "F",
+        "in": "Schlager",
+        "out": "Elliot Anderson (record sale)",
+        "why": "Lost their midfield engine for a British record; barely reinvested."
+      }
+    },
+    {
+      "team": "Everton",
+      "champion_pct": 0.0,
+      "top4_pct": 3.6,
+      "relegation_pct": 0.5,
+      "exp_points": 51.2,
+      "exp_rank": 11.8,
+      "attack": 0.024,
+      "defence": 0.075,
+      "elo": 1527,
+      "transfer": {
+        "attack": 0.01,
+        "defence": 0.02,
+        "grade": "C+",
+        "in": "Hackney, Norgaard, George, Rohl",
+        "out": "Gueye, Coleman",
+        "why": "Solid midfield refresh, modest overall."
+      }
+    },
+    {
+      "team": "Leeds",
+      "champion_pct": 0.0,
+      "top4_pct": 3.4,
+      "relegation_pct": 0.6,
+      "exp_points": 50.6,
+      "exp_rank": 12.2,
+      "attack": 0.154,
+      "defence": -0.081,
+      "elo": 1515,
+      "transfer": {
+        "attack": 0.01,
+        "defence": 0.03,
+        "grade": "B-",
+        "in": "Trafford (GK), C. Wilson, Muharemovic",
+        "out": "Struijk",
+        "why": "Upgraded goalkeeper and depth for a survival push."
+      }
+    },
+    {
+      "team": "Sunderland",
+      "champion_pct": 0.0,
+      "top4_pct": 1.9,
+      "relegation_pct": 1.1,
+      "exp_points": 48.9,
+      "exp_rank": 12.9,
+      "attack": -0.022,
+      "defence": 0.053,
+      "elo": 1526,
+      "transfer": {
+        "attack": -0.02,
+        "defence": -0.02,
+        "grade": "F",
+        "in": "Meunier",
+        "out": "Mayenda",
+        "why": "Almost no reinforcement despite Europa commitments."
+      }
+    },
+    {
+      "team": "Crystal Palace",
+      "champion_pct": 0.0,
+      "top4_pct": 1.4,
+      "relegation_pct": 1.2,
+      "exp_points": 47.9,
+      "exp_rank": 13.4,
+      "attack": 0.057,
+      "defence": -0.064,
+      "elo": 1521,
+      "transfer": {
+        "attack": -0.01,
+        "defence": -0.05,
+        "grade": "D-",
+        "in": "Mingueza",
+        "out": "Lacroix",
+        "why": "Lost a key centre-back, thin cover with European football added."
+      }
+    },
+    {
+      "team": "Ipswich",
+      "champion_pct": 0.0,
+      "top4_pct": 0.0,
+      "relegation_pct": 97.5,
+      "exp_points": 23.7,
+      "exp_rank": 18.8,
+      "attack": -0.44,
+      "defence": -0.399,
+      "elo": 1406,
+      "transfer": {
+        "attack": 0.03,
+        "defence": 0.02,
+        "grade": "C+",
+        "in": "Maeda, Diop, Fatawu, Emersonn, Lukic",
+        "out": "\u2014",
+        "why": "Strong window for a promoted side; lifts them above the promoted baseline."
+      }
+    },
+    {
+      "team": "Hull",
+      "champion_pct": 0.0,
+      "top4_pct": 0.0,
+      "relegation_pct": 98.4,
+      "exp_points": 22.8,
+      "exp_rank": 19.0,
+      "attack": -0.47,
+      "defence": -0.419,
+      "elo": 1472,
+      "transfer": {
+        "attack": 0.0,
+        "defence": 0.0,
+        "grade": "D",
+        "in": "Butland, Targett, Morita",
+        "out": "Pandur",
+        "why": "Promoted; still mid-rebuild \u2014 sits at the promoted baseline."
+      }
+    },
+    {
+      "team": "Coventry",
+      "champion_pct": 0.0,
+      "top4_pct": 0.0,
+      "relegation_pct": 99.0,
+      "exp_points": 21.7,
+      "exp_rank": 19.1,
+      "attack": -0.49,
+      "defence": -0.439,
+      "elo": 1500,
+      "transfer": {
+        "attack": -0.02,
+        "defence": -0.02,
+        "grade": "D-",
+        "in": "Amenda, Tchaouna",
+        "out": "\u2014",
+        "why": "Promoted and look underprepared for the step up."
+      }
+    }
+  ]
+}
